@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mashhur Agency — TikTok</title>
+<style>
+body{font-family:Georgia,serif;max-width:640px;margin:32px auto;padding:0 16px;color:#1C1C1E;background:#F7F3EE;line-height:1.55}
+h1{color:#7A1E2C;font-size:24px}input{width:100%;padding:10px;font-size:15px;box-sizing:border-box;border:1px solid #B89B5E;border-radius:6px}
+button,a.btn{display:inline-block;margin-top:12px;background:#7A1E2C;color:#F7F3EE;border:0;border-radius:24px;padding:11px 22px;font-size:15px;cursor:pointer;text-decoration:none}
+code{display:block;word-break:break-all;background:#fff;border:1px solid #B89B5E;border-radius:6px;padding:10px;font-size:14px;margin-top:8px}
+.ok{color:#2e7d32}.err{color:#b00020}.box{background:#fff;border-radius:10px;padding:16px;margin-top:16px}
+</style></head><body>
+<h1>Mashhur Agency — TikTok</h1>
+<div id="start" class="box">
+  <p><b>1.</b> Client key (TikTok developer portal → your app → Credentials):</p>
+  <input id="ck" placeholder="Client key" autocomplete="off">
+  <button id="go">Connect TikTok</button>
+</div>
+<div id="done" class="box" style="display:none">
+  <p class="ok"><b>✓ TikTok returned a one-time code.</b> It works for about 10 minutes.</p>
+  <p><b>2.</b> Copy this text:</p>
+  <code id="arg"></code>
+  <button id="copy">Copy</button>
+  <p><b>3.</b> Open GitHub Actions → <b>Run workflow</b>: command = <b>tiktok-auth</b>, args = paste the text, then <b>Run workflow</b>.</p>
+  <a class="btn" href="https://github.com/kardiolog08/mashhur-ai-agency/actions/workflows/agency.yml" target="_blank" rel="noopener">Open GitHub Actions</a>
+</div>
+<p id="msg" class="err"></p>
+<script>
+const REDIRECT = location.origin + location.pathname;
+const SCOPES = "user.info.basic,user.info.stats,video.publish,video.list";
+const q = new URLSearchParams(location.search);
+function b64url(s){return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+if (q.get("error")) {
+  document.getElementById("msg").textContent = "TikTok error: " + q.get("error") + " " + (q.get("error_description")||"");
+} else if (q.get("code")) {
+  let expected = ""; try { expected = sessionStorage.getItem("tt_state") || ""; } catch(e) {}
+  if (expected && q.get("state") !== expected) {
+    document.getElementById("msg").textContent = "State mismatch — please start again.";
+  } else {
+    document.getElementById("start").style.display = "none";
+    document.getElementById("done").style.display = "block";
+    document.getElementById("arg").textContent = "--code " + b64url(q.get("code"));
+    history.replaceState(null, "", REDIRECT);
+  }
+}
+document.getElementById("go").onclick = () => {
+  const ck = document.getElementById("ck").value.trim();
+  if (!ck) { document.getElementById("msg").textContent = "Enter the client key first."; return; }
+  const state = Math.random().toString(36).slice(2);
+  try { sessionStorage.setItem("tt_state", state); } catch(e) {}
+  location.href = "https://www.tiktok.com/v2/auth/authorize/?" + new URLSearchParams({
+    client_key: ck, scope: SCOPES, response_type: "code", redirect_uri: REDIRECT, state });
+};
+const c = document.getElementById("copy");
+if (c) c.onclick = () => { navigator.clipboard.writeText(document.getElementById("arg").textContent).then(() => c.textContent = "Copied ✓"); };
+</script>
+</body></html>
