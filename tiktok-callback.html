@@ -25,7 +25,7 @@ code{display:block;word-break:break-all;background:#fff;border:1px solid #B89B5E
 <p id="msg" class="err"></p>
 <script>
 const REDIRECT = location.origin + location.pathname;
-const SCOPES = "user.info.basic,user.info.stats,video.publish,video.list";
+const SCOPES = "user.info.basic,user.info.stats,video.publish,video.upload,video.list";
 const q = new URLSearchParams(location.search);
 function b64url(s){return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
 if (q.get("error")) {
