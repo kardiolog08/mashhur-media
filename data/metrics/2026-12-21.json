@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-21",
+  "collected_at": "2026-12-21T00:15:43.448716+05:00",
+  "instagram": {
+    "account": {
+      "reach": 1964,
+      "views": 3046,
+      "profile_views": 8,
+      "accounts_engaged": 31,
+      "total_interactions": 54,
+      "website_clicks": 0,
+      "followers": 2860
+    },
+    "posts": [
+      {
+        "id": "17892220437652574",
+        "type": "REELS",
+        "ts": "2026-12-20T13:58:32+0000",
+        "reach": 1485,
+        "views": 1803,
+        "likes": 15,
+        "comments": 4,
+        "shares": 2,
+        "saved": 1,
+        "total_interactions": 25
+      },
+      {
+        "id": "18389794102234852",
+        "type": "FEED",
+        "ts": "2026-12-20T12:37:03+0000",
+        "reach": 130,
+        "views": 196,
+        "likes": 2,
+        "comments": 4,
+        "shares": 4,
+        "saved": 1,
+        "total_interactions": 13
+      },
+      {
+        "id": "18116215007274352",
+        "type": "FEED",
+        "ts": "2026-12-20T07:55:15+0000",
+        "reach": 91,
+        "views": 215,
+        "likes": 4,
+        "comments": 2,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 9
+      },
+      {
+        "id": "18132586267880174",
+        "type": "FEED",
+        "ts": "2026-12-20T02:47:07+0000",
+        "reach": 189,
+        "views": 255,
+        "likes": 3,
+        "comments": 2,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 8
+      },
+      {
+        "id": "18107929679370041",
+        "type": "REELS",
+        "ts": "2026-12-19T13:45:39+0000",
+        "reach": 1791,
+        "views": 2200,
+        "likes": 14,
+        "comments": 2,
+        "shares": 2,
+        "saved": 1,
+        "total_interactions": 20
+      },
+      {
+        "id": "17858028984697256",
+        "type": "FEED",
+        "ts": "2026-12-19T07:51:39+0000",
+        "reach": 187,
+        "views": 349,
+        "likes": 4,
+        "comments": 3,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 10
+      },
+      {
+        "id": "17898814335433919",
+        "type": "FEED",
+        "ts": "2026-12-19T02:50:30+0000",
+        "reach": 197,
+        "views": 276,
+        "likes": 3,
+        "comments": 2,
+        "shares": 2,
+        "saved": 1,
+        "total_interactions": 9
+      },
+      {
+        "id": "18124919398755846",
+        "type": "REELS",
+        "ts": "2026-12-18T13:58:29+0000",
+        "reach": 283,
+        "views": 341,
+        "likes": 7,
+        "comments": 2,
+        "shares": 2,
+        "saved": 0,
+        "total_interactions": 12
+      },
+      {
+        "id": "18151347940586611",
+        "type": "FEED",
+        "ts": "2026-12-18T08:08:05+0000",
+        "reach": 184,
+        "views": 378,
+        "likes": 2,
+        "comments": 2,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 7
+      },
+      {
+        "id": "18041986370850934",
+        "type": "FEED",
+        "ts": "2026-12-18T02:53:28+0000",
+        "reach": 309,
+        "views": 426,
+        "likes": 5,
+        "comments": 2,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 10
+      },
+      {
+        "id": "18455966293131287",
+        "type": "REELS",
+        "ts": "2026-12-17T14:03:12+0000",
+        "reach": 199,
+        "views": 265,
+        "likes": 5,
+        "comments": 2,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 10
+      },
+      {
+        "id": "17907506307370914",
+        "type": "FEED",
+        "ts": "2026-12-17T08:02:51+0000",
+        "reach": 160,
+        "views": 343,
+        "likes": 4,
+        "comments": 4,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 10
+      },
+      {
+        "id": "18116247023624412",
+        "type": "FEED",
+        "ts": "2026-12-17T02:52:22+0000",
+        "reach": 420,
+        "views": 560,
+        "likes": 4,
+        "comments": 2,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 9
+      },
+      {
+        "id": "18100221230148082",
+        "type": "REELS",
+        "ts": "2026-12-16T14:01:22+0000",
+        "reach": 1021,
+        "views": 1361,
+        "likes": 25,
+        "comments": 4,
+        "shares": 4,
+        "saved": 1,
+        "total_interactions": 36
+      },
+      {
+        "id": "18124447820470496",
+        "type": "FEED",
+        "ts": "2026-12-16T08:01:20+0000",
+        "reach": 234,
+        "views": 488,
+        "likes": 8,
+        "comments": 4,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 16
+      }
+    ]
+  },
+  "facebook": {
+    "page": {
+      "followers_count": 0,
+      "fan_count": 0,
+      "id": "1488469804347379"
+    },
+    "posts": [
+      {
+        "id": "1488469804347379_122109893145576120",
+        "ts": "2026-12-20T13:59:23+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122109874227576120",
+        "ts": "2026-12-20T12:46:52+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122109786351576120",
+        "ts": "2026-12-20T07:55:32+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122109710703576120",
+        "ts": "2026-12-20T02:47:10+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122109479013576120",
+        "ts": "2026-12-19T13:46:35+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122109367719576120",
+        "ts": "2026-12-19T07:51:56+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122109245289576120",
+        "ts": "2026-12-19T02:50:33+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122108979495576120",
+        "ts": "2026-12-18T13:59:30+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122108857431576120",
+        "ts": "2026-12-18T08:08:22+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      },
+      {
+        "id": "1488469804347379_122108706717576120",
+        "ts": "2026-12-18T02:53:31+0000",
+        "shares": 0,
+        "reactions": 0,
+        "comments": 0
+      }
+    ]
+  },
+  "youtube": {
+    "channel": {
+      "viewCount": "337633",
+      "subscriberCount": "2050",
+      "hiddenSubscriberCount": false,
+      "videoCount": "33"
+    },
+    "videos": [
+      {
+        "id": "h7EyYdbd7xg",
+        "title": "Стресс юракка қандай таъсир қилади? Асабийлашиш босим ва инфарктга сабаб бўладими? #Shorts",
+        "ts": "2026-12-20T13:58:54Z",
+        "viewCount": "4",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "zTD_qgV9ovU",
+        "title": "Robot bola tug'adi? Siz bunga tayyormisiz? Kardiolog javobi #Shorts",
+        "ts": "2026-12-20T12:47:20Z",
+        "viewCount": "2",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "T2vBLBpwfig",
+        "title": "Аёлларда инфаркт белгилари қандай? Нега аёллар инфарктни кеч сезади? #Shorts",
+        "ts": "2026-12-19T13:46:05Z",
+        "viewCount": "26",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "lZNqUyVTQuY",
+        "title": "Хуррак ва уйқу апноэси юракка хавфлими? Кечаси неча соат ухлаш керак? #Shorts",
+        "ts": "2026-12-18T13:58:59Z",
+        "viewCount": "22",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "Da4pAC2Je-0",
+        "title": "Қандли диабет юракка қандай таъсир қилади? Қайси кўрсаткичларни кузатиш керак? #Shorts",
+        "ts": "2026-12-17T14:03:58Z",
+        "viewCount": "19",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "yXHFo3zrUls",
+        "title": "Кунига неча қадам юриш керак? 10 000 қадам шартми — илмий далиллар #Shorts",
+        "ts": "2026-12-16T14:02:02Z",
+        "viewCount": "11",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "xpWvpYuskeM",
+        "title": "Юрак етишмовчилигининг эрта белгилари қандай? Оёқ шиши ва ҳансираш қачон юракдан? #Shorts",
+        "ts": "2026-12-15T14:58:32Z",
+        "viewCount": "117",
+        "likeCount": "1",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "Yk4IElSleHw",
+        "title": "Бўлмачалар фибрилляцияси нима ва инсульт хавфи қанча? ESC 2024 | Мерцательная аритмия #Shorts",
+        "ts": "2026-12-14T15:02:18Z",
+        "viewCount": "681",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "M1_IQayS9mw",
+        "title": "ЭКГ нимани кўрсатади ва нимани кўрсатмайди? Нормал ЭКГ — юрак соғ дегани эмасми? #Shorts",
+        "ts": "2026-12-13T14:34:23Z",
+        "viewCount": "1182",
+        "likeCount": "5",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "cXE-loqcRIo",
+        "title": "ЛПНП холестерин нормаси қанча? Нега ҳамма учун бир хил эмас | Норма ЛПНП по ESC #Shorts",
+        "ts": "2026-12-12T14:34:15Z",
+        "viewCount": "291",
+        "likeCount": "1",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "hSVAooc4emI",
+        "title": "Кунига қанча туз ейиш мумкин? 5 граммдан кам — амалда қандай | Сколько соли в день? #Shorts",
+        "ts": "2026-12-11T14:56:24Z",
+        "viewCount": "35",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "p98rD5fN0hQ",
+        "title": "Инфаркт белгилари қандай? 5 белги ва нега дарҳол 103 га қўнғироқ қилиш керак #Shorts",
+        "ts": "2026-12-10T15:00:46Z",
+        "viewCount": "118",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "sU7GLaNI03c",
+        "title": "Қон босими 130/85 нормами? ESC 2024 бўйича босим тоифалари | Давление 130/85 норма? #Shorts",
+        "ts": "2026-12-09T13:37:36Z",
+        "viewCount": "93",
+        "likeCount": "3",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "JMVjl29mjD8",
+        "title": "Босим нормал бўлса, дорини тўхтатса бўладими? Кардиолог жавоби #Shorts",
+        "ts": "2026-12-08T08:44:29Z",
+        "viewCount": "6857",
+        "likeCount": "10",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "lvHTWxsFysg",
+        "title": "Холестерин нормаси қанча бўлиши керак? ЛПНП мақсади хавфга қараб #Shorts",
+        "ts": "2026-12-07T09:04:36Z",
+        "viewCount": "56",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    ]
+  },
+  "tiktok": {
+    "user": {
+      "follower_count": 79,
+      "likes_count": 32,
+      "video_count": 6
+    },
+    "videos": [
+      {
+        "like_count": 6,
+        "share_count": 0,
+        "title": "#MashhurAgency ",
+        "view_count": 458,
+        "comment_count": 0,
+        "create_time": 1796824412,
+        "id": "7717302060743462166"
+      },
+      {
+        "title": "",
+        "view_count": 37,
+        "comment_count": 2,
+        "create_time": 1792293392,
+        "id": "7697841270789573910",
+        "like_count": 4,
+        "share_count": 1
+      },
+      {
+        "title": "",
+        "view_count": 24,
+        "comment_count": 1,
+        "create_time": 1792293385,
+        "id": "7697841302649507074",
+        "like_count": 5,
+        "share_count": 0
+      },
+      {
+        "like_count": 7,
+        "share_count": 1,
+        "title": "",
+        "view_count": 680,
+        "comment_count": 1,
+        "create_time": 1792293382,
+        "id": "7697841285654138134"
+      },
+      {
+        "like_count": 5,
+        "share_count": 0,
+        "title": "",
+        "view_count": 14,
+        "comment_count": 1,
+        "create_time": 1792293366,
+        "id": "7697841219241577750"
+      },
+      {
+        "create_time": 1792278727,
+        "id": "7697778482981391638",
+        "like_count": 5,
+        "share_count": 0,
+        "title": "",
+        "view_count": 701,
+        "comment_count": 1
+      }
+    ]
+  },
+  "telegram": {
+    "members": 4
+  },
+  "leads": {
+    "total": 0,
+    "converted": {},
+    "by_source": {}
+  }
+}

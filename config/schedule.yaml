@@ -1,0 +1,33 @@
+# Кунлик мажбурий режа ва жойлаш слотлари (Тошкент вақти, UTC+5).
+# Слотлар GitHub Actions cron'ига мос келади (.github/workflows/publish.yml).
+timezone: "Asia/Tashkent"
+slots: ["08:00", "13:00", "19:00"]
+
+daily:
+  instagram:
+    reels: 1
+    post_or_carousel: 1
+    stories: 2
+  youtube:
+    shorts: 1
+    weekly_longform_plan: true   # ҳар душанба
+  tiktok:
+    video: 1
+  facebook:
+    post: 1
+    video: 1
+  telegram:
+    useful_post: 1
+    interactive: 1               # сўровнома / савол
+  whatsapp:
+    status_visuals: 2            # API Status'ни қўллламайди — сизга Telegram'да тайёр юборилади
+    client_messages: true
+
+# Платформалар ёқиқ/ўчиқ (калит қўшилмагунча false қолдиринг — тизим бузилмайди, ўтказиб юборади)
+enabled:
+  instagram: true
+  facebook: true
+  youtube: true
+  tiktok: true
+  telegram: true
+  whatsapp: false   # ҳозирча ишлатилмайди

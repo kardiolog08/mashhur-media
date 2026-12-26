@@ -1,0 +1,410 @@
+{
+  "_v2": true,
+  "topic_id": "lifestyle",
+  "theme_uz": "Уйқу ва юрак: 7–9 соат, хуррак ва апноэ",
+  "cta_service": "consult",
+  "sources": [
+    {
+      "claim": "Уйқу — Life's Essential 8 омилларидан бири; катталар учун 7–9 соат",
+      "source": "Lloyd-Jones DM et al. Life's Essential 8: Updating and Enhancing the American Heart Association's Construct of Cardiovascular Health. Circulation",
+      "year": 2022,
+      "type": "guideline"
+    },
+    {
+      "claim": "Обструктив уйқу апноэси гипертензия ва бўлмачалар фибрилляцияси билан боғлиқ",
+      "source": "Yeghiazarians Y et al. Obstructive Sleep Apnea and Cardiovascular Disease: A Scientific Statement From the American Heart Association. Circulation",
+      "year": 2021,
+      "type": "guideline"
+    },
+    {
+      "claim": "Катталар учун кечасига камида 7 соат уйқу",
+      "source": "AASM/SRS Consensus Statement: Recommended Amount of Sleep for a Healthy Adult",
+      "year": 2015,
+      "type": "guideline"
+    },
+    {
+      "claim": "Life's Essential 8 уйқу шкаласи: энг юқори балл 7–9 соатга; кам уйқу ва ≥10 соат пастроқ баҳоланади",
+      "source": "Lloyd-Jones DM et al. Life's Essential 8: Updating and Enhancing the American Heart Association's Construct of Cardiovascular Health. Circulation",
+      "year": 2022,
+      "type": "guideline"
+    }
+  ],
+  "instagram": {
+    "reels": {
+      "hook": "Хуррак — фақат шовқинми?",
+      "slides": [
+        {
+          "title": "Хуррак — фақат шовқинми?",
+          "text": "Баъзан бу юрак учун муҳим сигнал"
+        },
+        {
+          "title": "Life's Essential 8",
+          "text": "Уйқу — юрак саломатлигининг 8 омилидан бири"
+        },
+        {
+          "title": "Катталар учун норма",
+          "text": "Кечасига 7–9 соат уйқу"
+        },
+        {
+          "title": "Уйқу апноэси",
+          "text": "Уйқуда нафас қисқа вақтга тўхтаб қолади"
+        },
+        {
+          "title": "Юрак билан боғлиқлиги",
+          "text": "Юқори босим ва бўлмачалар фибрилляцияси"
+        },
+        {
+          "title": "Огоҳлантирувчи белгилар",
+          "text": "Қаттиқ хуррак, нафас тўхташи, кундузги уйқучанлик"
+        },
+        {
+          "title": "Бугундан бошланг",
+          "text": "Бир вақтда ётинг, кечқурун телефонни четга қўйинг"
+        }
+      ],
+      "script_uz": "Хуррак — фақат оиладагиларга халақит берадиган шовқинми? Баъзан йўқ. Кўпчилик кечаси беш-олти соат ухлайди ва буни одатий деб ҳисоблайди. Америка юрак ассоциациясининг Life's Essential 8 мезонларида уйқу юрак саломатлигининг саккиз асосий омилидан бири. Катталар учун тавсия — кечасига етти-тўққиз соат. Яна бир муҳим масала — обструктив уйқу апноэси. Бунда уйқуда нафас қисқа вақтга тўхтаб қолади. У юқори қон босими ва бўлмачалар фибрилляцияси билан боғлиқ. Масалан, турмуш ўртоғингиз «кечаси қаттиқ хуррак отасиз, баъзан нафасингиз тўхтайди» дейди, сиз эса кундузи ишда ёки машинада ухлаб қоласиз. Бу текширув учун сабаб. Амалий маслаҳат: ҳар куни бир вақтда ётинг, кечқурун телефонни четга қўйинг. Хуррак, кундузги уйқучанлик ва босим бирга бўлса — шифокорга мурожаат қилинг. Видеони сақланг ва хуррак отадиган яқинингизга юборинг.",
+      "caption_uz": "Уйқу — юрак учун «дам олиш» эмас, балки саломатлик омили. AHA Life's Essential 8 бўйича катталар учун тавсия — кечасига 7–9 соат. Қаттиқ хуррак, уйқуда нафас тўхташи ва кундузги уйқучанлик уйқу апноэсининг белгилари бўлиши мумкин — у юқори қон босими билан боғлиқ.\n\nБу белгилар бўлса, юрак ва босимни текширтириш вақти келди. Консультацияда ЭКГ ва ЭхоКГни ўзим бажараман.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "caption_ru": "Сон — один из 8 факторов здоровья сердца по AHA (Life's Essential 8): взрослым нужно 7–9 часов. Громкий храп, остановки дыхания и дневная сонливость — повод обследоваться.\nЗапись: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nИнформация носит ознакомительный характер. Диагноз и лечение назначает только врач.\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "hashtags": [
+        "#mashhurkardiolog",
+        "#уйқу",
+        "#хуррак",
+        "#апноэ",
+        "#храп",
+        "#сонисердце",
+        "#юраксаломатлиги",
+        "#кардиолог"
+      ]
+    },
+    "image": {
+      "image": {
+        "title": "Кўп ухлаш ҳар доим яхшими?",
+        "text": "Юрак учун энг яхши оралиқ — 7–9 соат. 10 соатдан узоқ уйқу ҳам эътибор талаб қилади."
+      },
+      "caption_uz": "Америка юрак ассоциациясининг Life's Essential 8 шкаласида энг юқори балл кечасига 7–9 соатлик уйқуга берилади. Кам уйқу ҳам, кечасига 10 соатдан ортиқ уйқу ҳам пастроқ баҳоланади.\n\nАгар узоқ ухласангиз ҳам эрталаб ҳолсиз турсангиз ва кундузи мудрасангиз — буни шифокорингизга айтинг.\n\nСақлаб қўйинг ва оилангиз билан улашинг.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "caption_ru": "Больше сна — не всегда лучше. В шкале Life's Essential 8 (AHA) наивысший балл — за 7–9 часов сна; и недосып, и сон более 10 часов оцениваются ниже. Если после долгого сна вы разбиты и днём сонливы — скажите об этом врачу.\nЗапись: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nИнформация носит ознакомительный характер. Диагноз и лечение назначает только врач.\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "hashtags": [
+        "#mashhurkardiolog",
+        "#уйқу",
+        "#юраксаломатлиги",
+        "#соғломтурмуштарзи",
+        "#кардиолог",
+        "#LifesEssential8"
+      ]
+    },
+    "stories": [
+      {
+        "title": "Кеча неча соат ухладингиз?",
+        "text": "Белгиланг: 6 соатдан кам, 6–7, 7–9 ёки 9 дан кўп",
+        "cta": "Белгиланг"
+      },
+      {
+        "title": "Хуррак — шунчаки шовқинми?",
+        "text": "Бугун 19:00 да — уйқу, хуррак ва юрак ҳақида",
+        "cta": "Эслатмани ёқинг"
+      },
+      {
+        "title": "Кечки одат",
+        "text": "Ётишдан бир соат олдин телефонни четга қўйинг",
+        "cta": "Бугун синаб кўринг"
+      }
+    ],
+    "post": {
+      "type": "carousel",
+      "slides": [
+        {
+          "title": "Юрак учун тинч уйқу",
+          "text": "7 оддий кечки одат — сақлаб қўйинг"
+        },
+        {
+          "title": "1. Бир хил вақт",
+          "text": "Ҳар куни, дам олишда ҳам, бир вақтда ётинг ва туринг"
+        },
+        {
+          "title": "2. Қоронғи ва салқин хона",
+          "text": "Чироқни ўчиринг, хонани шамоллатинг, шовқинни камайтиринг"
+        },
+        {
+          "title": "3. Экрансиз бир соат",
+          "text": "Ётишдан олдин телефон ва телевизорни четга қўйинг"
+        },
+        {
+          "title": "4. Кечки қаҳва ва чой",
+          "text": "Кечқурун кофеинли ичимликларни камайтиринг"
+        },
+        {
+          "title": "5. Енгил кечки овқат",
+          "text": "Ётишдан 2–3 соат олдин оғир, ёғли овқатдан сақланинг"
+        },
+        {
+          "title": "6. Кундузи ҳаракат",
+          "text": "Кундузги юриш ва кун ёруғи кечки уйқуга ёрдам беради"
+        },
+        {
+          "title": "7. Хурракка эътибор",
+          "text": "Қаттиқ хуррак ва нафас тўхташи бўлса — шифокорга айтинг"
+        },
+        {
+          "title": "Эслатма",
+          "text": "Уйқусизлик узоқ давом этса — шифокор билан маслаҳатлашинг"
+        }
+      ],
+      "caption_uz": "Юрак учун тинч уйқунинг 7 одати: бир хил вақтда ётиш, қоронғи ва салқин хона, экрансиз бир соат, кечқурун кам кофеин, енгил кечки овқат, кундузи ҳаракат ва хурракка эътибор. Уйқусизлик узоқ давом этса — шифокор билан маслаҳатлашинг.\n\nСақлаб қўйинг ва уйқуси бузилган яқинингизга юборинг.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "caption_ru": "7 привычек для спокойного сна и здоровья сердца: ложиться в одно время, тёмная прохладная комната, час без экранов, меньше кофеина вечером, лёгкий ужин, движение днём и внимание к храпу. Если бессонница затягивается — обратитесь к врачу.\nЗапись: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nИнформация носит ознакомительный характер. Диагноз и лечение назначает только врач.\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "hashtags": [
+        "#mashhurkardiolog",
+        "#уйқу",
+        "#уйқугигиенаси",
+        "#хуррак",
+        "#юраксаломатлиги",
+        "#кардиолог"
+      ]
+    }
+  },
+  "youtube": {
+    "shorts": {
+      "hook": "Хуррак — фақат шовқинми?",
+      "slides": [
+        {
+          "title": "Хуррак — фақат шовқинми?",
+          "text": "Баъзан бу юрак учун муҳим сигнал"
+        },
+        {
+          "title": "Life's Essential 8",
+          "text": "Уйқу — юрак саломатлигининг 8 омилидан бири"
+        },
+        {
+          "title": "Катталар учун норма",
+          "text": "Кечасига 7–9 соат уйқу"
+        },
+        {
+          "title": "Уйқу апноэси",
+          "text": "Уйқуда нафас қисқа вақтга тўхтаб қолади"
+        },
+        {
+          "title": "Юрак билан боғлиқлиги",
+          "text": "Юқори босим ва бўлмачалар фибрилляцияси"
+        },
+        {
+          "title": "Огоҳлантирувчи белгилар",
+          "text": "Қаттиқ хуррак, нафас тўхташи, кундузги уйқучанлик"
+        },
+        {
+          "title": "Бугундан бошланг",
+          "text": "Бир вақтда ётинг, кечқурун телефонни четга қўйинг"
+        }
+      ],
+      "script_uz": "Хуррак — фақат оиладагиларга халақит берадиган шовқинми? Баъзан йўқ. Кўпчилик кечаси беш-олти соат ухлайди ва буни одатий деб ҳисоблайди. Америка юрак ассоциациясининг Life's Essential 8 мезонларида уйқу юрак саломатлигининг саккиз асосий омилидан бири. Катталар учун тавсия — кечасига етти-тўққиз соат. Яна бир муҳим масала — обструктив уйқу апноэси. Бунда уйқуда нафас қисқа вақтга тўхтаб қолади. У юқори қон босими ва бўлмачалар фибрилляцияси билан боғлиқ. Масалан, турмуш ўртоғингиз «кечаси қаттиқ хуррак отасиз, баъзан нафасингиз тўхтайди» дейди, сиз эса кундузи ишда ёки машинада ухлаб қоласиз. Бу текширув учун сабаб. Амалий маслаҳат: ҳар куни бир вақтда ётинг, кечқурун телефонни четга қўйинг. Хуррак, кундузги уйқучанлик ва босим бирга бўлса — шифокорга мурожаат қилинг. Видеони сақланг ва хуррак отадиган яқинингизга юборинг.",
+      "title": "Хуррак ва уйқу апноэси юракка хавфлими? Кечаси неча соат ухлаш керак?",
+      "description": "AHA Life's Essential 8 (2022) мезонларида уйқу юрак саломатлигининг асосий омилларидан бири: катталар учун кечасига 7–9 соат. Обструктив уйқу апноэси юқори қон босими ва бўлмачалар фибрилляцияси билан боғлиқ (AHA 2021 илмий баёноти). Қаттиқ хуррак, уйқуда нафас тўхташи ва кундузги уйқучанлик — шифокорга мурожаат қилиш учун сабаб.\n\nКонсультацияда босим, ЭКГ ва ЭхоКГ орқали юрак ҳолатини баҳолаймиз.\nМашхура Сирожиддиновна — кардиолог, ЭхоКГ ва допплер мутахассиси, Тошкент.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.\n\nМанбалар:\n• Lloyd-Jones DM et al. Life's Essential 8: Updating and Enhancing the American Heart Association's Construct of Cardiovascular Health. Circulation (2022)\n• Yeghiazarians Y et al. Obstructive Sleep Apnea and Cardiovascular Disease: A Scientific Statement From the American Heart Association. Circulation (2021)\n• AASM/SRS Consensus Statement: Recommended Amount of Sleep for a Healthy Adult (2015)\n• Lloyd-Jones DM et al. Life's Essential 8: Updating and Enhancing the American Heart Association's Construct of Cardiovascular Health. Circulation (2022)",
+      "tags": [
+        "хуррак",
+        "уйқу апноэси",
+        "уйқу ва юрак",
+        "неча соат ухлаш керак",
+        "юқори қон босими",
+        "кардиолог Тошкент",
+        "храп",
+        "апноэ сна",
+        "сон и сердце",
+        "сколько нужно спать",
+        "давление и храп",
+        "кардиолог Ташкент",
+        "mashhurkardiolog"
+      ]
+    }
+  },
+  "tiktok": {
+    "hook": "Хуррак — фақат шовқинми?",
+    "slides": [
+      {
+        "title": "Хуррак — фақат шовқинми?",
+        "text": "Баъзан бу юрак учун муҳим сигнал"
+      },
+      {
+        "title": "Life's Essential 8",
+        "text": "Уйқу — юрак саломатлигининг 8 омилидан бири"
+      },
+      {
+        "title": "Катталар учун норма",
+        "text": "Кечасига 7–9 соат уйқу"
+      },
+      {
+        "title": "Уйқу апноэси",
+        "text": "Уйқуда нафас қисқа вақтга тўхтаб қолади"
+      },
+      {
+        "title": "Юрак билан боғлиқлиги",
+        "text": "Юқори босим ва бўлмачалар фибрилляцияси"
+      },
+      {
+        "title": "Огоҳлантирувчи белгилар",
+        "text": "Қаттиқ хуррак, нафас тўхташи, кундузги уйқучанлик"
+      },
+      {
+        "title": "Бугундан бошланг",
+        "text": "Бир вақтда ётинг, кечқурун телефонни четга қўйинг"
+      }
+    ],
+    "script_uz": "Хуррак — фақат оиладагиларга халақит берадиган шовқинми? Баъзан йўқ. Кўпчилик кечаси беш-олти соат ухлайди ва буни одатий деб ҳисоблайди. Америка юрак ассоциациясининг Life's Essential 8 мезонларида уйқу юрак саломатлигининг саккиз асосий омилидан бири. Катталар учун тавсия — кечасига етти-тўққиз соат. Яна бир муҳим масала — обструктив уйқу апноэси. Бунда уйқуда нафас қисқа вақтга тўхтаб қолади. У юқори қон босими ва бўлмачалар фибрилляцияси билан боғлиқ. Масалан, турмуш ўртоғингиз «кечаси қаттиқ хуррак отасиз, баъзан нафасингиз тўхтайди» дейди, сиз эса кундузи ишда ёки машинада ухлаб қоласиз. Бу текширув учун сабаб. Амалий маслаҳат: ҳар куни бир вақтда ётинг, кечқурун телефонни четга қўйинг. Хуррак, кундузги уйқучанлик ва босим бирга бўлса — шифокорга мурожаат қилинг. Видеони сақланг ва хуррак отадиган яқинингизга юборинг.",
+    "caption": "Хуррак ва юрак: қачон текширув керак? 😴 #уйқу #хуррак #юрак #mashhurkardiolog #храп"
+  },
+  "facebook": {
+    "video_description": "Оилангизда кечаси қаттиқ хуррак отадиган, кундузи эса телевизор олдида ухлаб қоладиган одам борми? Бу видео айнан у ҳақида.\n\nАмерика юрак ассоциациясининг Life's Essential 8 мезонларида уйқу юрак саломатлигининг саккиз асосий омилидан бири: катталар учун кечасига 7–9 соат. Обструктив уйқу апноэсида уйқуда нафас қисқа вақтга тўхтайди; у юқори қон босими ва бўлмачалар фибрилляцияси билан боғлиқ.\n\nЯқинингиз хурраги орасида нафас тўхтаётганини сезсангиз — бу текширув учун сабаб. Оила бўлиб уйқу тартибини яхшилаш: бир вақтда ётиш, кечқурун экранларни камайтириш.\n\nВидеони яқинларингиз билан улашинг.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+    "post": {
+      "text": "Дам олиш кунлари 11–12 соат ухлайсизми? Америка юрак ассоциациясининг Life's Essential 8 шкаласида энг юқори балл кечасига 7–9 соатлик уйқуга берилади, 10 соатдан ортиқ уйқу эса пастроқ баҳоланади. Узоқ ухласангиз ҳам ҳолсиз турсангиз ва кундузи мудрасангиз — шифокорингизга айтинг.\n\nУлашинг — оилангизда кимгадир керак бўлиши мумкин.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "image": {
+        "title": "Кўп ухлаш ҳар доим яхшими?",
+        "text": "Юрак учун энг яхши оралиқ — 7–9 соат. 10 соатдан узоқ уйқу ҳам эътибор талаб қилади."
+      }
+    },
+    "album_text": "Тинч уйқу — юрак учун ҳам муҳим. 7 оддий одат:\n1. Ҳар куни бир вақтда ётиш ва туриш.\n2. Қоронғи, салқин, тинч хона.\n3. Ётишдан бир соат олдин экрансиз.\n4. Кечқурун кофеинли ичимликларни камайтириш.\n5. Ётишдан 2–3 соат олдин оғир овқатдан сақланиш.\n6. Кундузи юриш ва кун ёруғи.\n7. Қаттиқ хуррак ва нафас тўхташи бўлса — шифокорга айтиш.\n\nСақлаб қўйинг ва оилангиз билан улашинг.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди."
+  },
+  "telegram": {
+    "video_caption": "<b>Уйқу ва юрак</b>\n\n• Катталар учун норма — кечасига 7–9 соат (AHA Life's Essential 8)\n• Уйқу апноэси юқори босим ва бўлмачалар фибрилляцияси билан боғлиқ\n\n<i>Қаттиқ хуррак + нафас тўхташи + кундузги уйқучанлик</i> — шифокорга мурожаат қилинг.\n\nКонсультация: ЭКГ ва ЭхоКГ билан.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.\n\n<b>Манбалар:</b>\n• Lloyd-Jones DM et al. Life's Essential 8: Updating and Enhancing the American Heart Association's Construct of Cardiovascular Health. Circulation (2022)\n• Yeghiazarians Y et al. Obstructive Sleep Apnea and Cardiovascular Disease: A Scientific Statement From the American Heart Association. Circulation (2021)\n• AASM/SRS Consensus Statement: Recommended Amount of Sleep for a Healthy Adult (2015)\n• Lloyd-Jones DM et al. Life's Essential 8: Updating and Enhancing the American Heart Association's Construct of Cardiovascular Health. Circulation (2022)",
+    "useful_post": {
+      "text": "<b>Кўп ухлаш ҳар доим яхшими?</b>\n\nLife's Essential 8 (AHA) шкаласида:\n• <b>7–9 соат</b> — энг юқори балл\n• Кам уйқу ва кечасига 10 соатдан ортиқ уйқу — пастроқ балл\n\n<i>Узоқ ухласангиз ҳам ҳолсиз турсангиз ва кундузи мудрасангиз — шифокорингизга айтинг.</i>\n\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "image": {
+        "title": "Кўп ухлаш ҳар доим яхшими?",
+        "text": "Юрак учун энг яхши оралиқ — 7–9 соат. 10 соатдан узоқ уйқу ҳам эътибор талаб қилади."
+      }
+    },
+    "carousel_text": "<b>Юрак учун тинч уйқу: 7 одат</b>\n\n1. Ҳар куни бир вақтда ётинг ва туринг\n2. Қоронғи, салқин, тинч хона\n3. Ётишдан бир соат олдин — <b>экрансиз</b>\n4. Кечқурун кофеинни камайтиринг\n5. Енгил кечки овқат (ётишдан 2–3 соат олдин)\n6. Кундузи юриш ва кун ёруғи\n7. Қаттиқ хуррак, нафас тўхташи — шифокорга айтинг\n\n<i>Уйқусизлик узоқ давом этса — шифокор билан маслаҳатлашинг.</i>\n\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди."
+  },
+  "date": "2026-12-18",
+  "source": "library",
+  "_review": {
+    "instagram.reels": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "instagram.post": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "instagram.stories": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "youtube.shorts": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "tiktok": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "facebook.post": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "facebook.video_description": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "telegram.useful_post": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "telegram.video_caption": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "facebook.album_text": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "telegram.carousel_text": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "instagram.image": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    }
+  },
+  "_held": [],
+  "_media": {
+    "instagram.reels": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/main_video.mp4",
+    "youtube.shorts": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/main_video.mp4",
+    "tiktok": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/main_video.mp4",
+    "facebook.video": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/main_video.mp4",
+    "telegram.video": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/main_video.mp4",
+    "instagram.post.0": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_01.jpg",
+    "instagram.post.1": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_02.jpg",
+    "instagram.post.2": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_03.jpg",
+    "instagram.post.3": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_04.jpg",
+    "instagram.post.4": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_05.jpg",
+    "instagram.post.5": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_06.jpg",
+    "instagram.post.6": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_07.jpg",
+    "instagram.post.7": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_08.jpg",
+    "instagram.post.8": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/ig_carousel/slide_09.jpg",
+    "instagram.image": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/morning_post.jpg",
+    "facebook.post": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/morning_post.jpg",
+    "telegram.useful_post": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/morning_post.jpg",
+    "instagram.story1": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/story1.jpg",
+    "facebook.story1": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/story1.jpg",
+    "instagram.story2": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/story2.jpg",
+    "facebook.story2": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/story2.jpg",
+    "instagram.story3": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/story3.jpg",
+    "facebook.story3": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-18/story3.jpg"
+  },
+  "_urls": {
+    "instagram.reels": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_reels.mp4",
+    "instagram.post.0": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_0.jpg",
+    "instagram.post.1": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_1.jpg",
+    "instagram.post.2": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_2.jpg",
+    "instagram.post.3": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_3.jpg",
+    "instagram.post.4": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_4.jpg",
+    "instagram.post.5": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_5.jpg",
+    "instagram.post.6": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_6.jpg",
+    "instagram.post.7": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_7.jpg",
+    "instagram.post.8": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_post_8.jpg",
+    "instagram.image": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_image.jpg",
+    "instagram.story1": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_story1.jpg",
+    "instagram.story2": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_story2.jpg",
+    "instagram.story3": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_story3.jpg",
+    "youtube.shorts": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_reels.mp4",
+    "tiktok": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_reels.mp4",
+    "facebook.video": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_reels.mp4",
+    "telegram.video": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_reels.mp4",
+    "facebook.post": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_image.jpg",
+    "telegram.useful_post": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_image.jpg",
+    "facebook.story1": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_story1.jpg",
+    "facebook.story2": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_story2.jpg",
+    "facebook.story3": "https://kardiolog08.github.io/mashhur-media/2026-12-18/instagram_story3.jpg"
+  },
+  "_slots": {
+    "instagram.image": "08:00",
+    "facebook.post": "08:00",
+    "telegram.useful_post": "08:00",
+    "instagram.story1": "08:00",
+    "facebook.story1": "08:00",
+    "instagram.post": "13:00",
+    "facebook.album": "13:00",
+    "telegram.carousel": "13:00",
+    "instagram.story2": "13:00",
+    "facebook.story2": "13:00",
+    "instagram.reels": "19:00",
+    "youtube.shorts": "19:00",
+    "tiktok": "19:00",
+    "facebook.video": "19:00",
+    "telegram.video": "19:00",
+    "instagram.story3": "19:00",
+    "facebook.story3": "19:00",
+    "telegram.story_handoff": "19:00"
+  },
+  "_voice": true
+}

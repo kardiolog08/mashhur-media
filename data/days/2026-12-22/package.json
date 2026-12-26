@@ -1,0 +1,420 @@
+{
+  "_v2": true,
+  "topic_id": "prevention",
+  "theme_uz": "Инсульт белгилари: Юз–Қўл–Нутқ–Вақт",
+  "cta_service": "consult",
+  "sources": [
+    {
+      "claim": "Инсульт белгиларини таниш учун F.A.S.T. қоидаси",
+      "source": "American Stroke Association (AHA/ASA): Stroke Warning Signs and Symptoms — F.A.S.T.",
+      "year": 2024,
+      "type": "guideline"
+    },
+    {
+      "claim": "Ўткир ишемик инсультда даволаш самараси вақтга боғлиқ, шошилинч тиббий ёрдам зарур",
+      "source": "AHA/ASA 2019 Guidelines for the Early Management of Patients With Acute Ischemic Stroke (Powers WJ et al., Stroke)",
+      "year": 2019,
+      "type": "guideline"
+    },
+    {
+      "claim": "Транзитор ишемик атака (ўтиб кетган белгилар) ҳам шошилинч баҳолашни талаб қилади",
+      "source": "Easton JD et al. Definition and Evaluation of Transient Ischemic Attack. AHA/ASA Scientific Statement, Stroke",
+      "year": 2009,
+      "type": "scientific statement"
+    },
+    {
+      "claim": "Инсультда тез ёрдам хизматини чақириш, белгилар бошланган вақтни аниқлаш, ютишни текширмасдан озиқлантирмаслик",
+      "source": "AHA/ASA 2019 Guidelines for the Early Management of Patients With Acute Ischemic Stroke (Powers WJ et al., Stroke)",
+      "year": 2019,
+      "type": "guideline"
+    }
+  ],
+  "instagram": {
+    "reels": {
+      "hook": "Инсультда ҳар бир дақиқа муҳим",
+      "slides": [
+        {
+          "title": "Инсультда вақт — муҳим",
+          "text": "Белгиларни эслаб қолиш осон"
+        },
+        {
+          "title": "«Ўтиб кетади» деб кутманг",
+          "text": "Даволаш эрта бошланса, натижа яхшироқ бўлиши мумкин"
+        },
+        {
+          "title": "F — Юз",
+          "text": "Жилмайганда юзнинг бир томони осиладими?"
+        },
+        {
+          "title": "A — Қўл",
+          "text": "Иккала қўлни кўтаринг: бири тушиб кетадими?"
+        },
+        {
+          "title": "S — Нутқ",
+          "text": "Гап тушунарсиз ёки ғализ бўлиб қолдими?"
+        },
+        {
+          "title": "B, E — Мувозанат ва кўриш",
+          "text": "Бирдан гандираклаш ёки кўриш бузилиши"
+        },
+        {
+          "title": "T — Вақт",
+          "text": "Дарҳол 103! Белгилар бошланган вақтни эслаб қолинг"
+        },
+        {
+          "title": "Профилактика режаси",
+          "text": "Хавф омилларини қабулда бирга баҳолаймиз"
+        }
+      ],
+      "script_uz": "Инсультда ҳар бир дақиқа муҳим. Белгиларни эслаб қолиш эса жуда осон. Кўпинча яқинлар белгини кўради, лекин «дам олсин, ўтиб кетади» деб кутишади. Инсультда мия қисми етарли қон ололмайди, даволаш қанча эрта бошланса, натижа шунча яхши бўлиши мумкин. Америка юрак ва инсульт ассоциацияси оддий FAST қоидасини тавсия қилади: юз, қўл, нутқ ва вақт. Кўпинча унга яна икки белги қўшилади — мувозанат ва кўриш. Бу BE FAST деб аталади. Масалан, дастурхон атрофида бувингиз бирдан пиёлани ушлай олмай қолди, гапи тушунарсиз бўлди. Ундан жилмайишни сўранг — юзнинг бир томони осилмаяптими? Иккала қўлини кўтаришни сўранг. Оддий гапни такрорлатинг. Бирортаси бузилса — кутманг, дарҳол 103 га қўнғироқ қилинг ва белгилар бошланган вақтни эслаб қолинг. Бу видеони оилангизга юборинг. Инсульт хавфини камайтириш режасини эса қабулда бирга тузамиз.",
+      "caption_uz": "Инсульт белгилари — BE FAST:\n• Мувозанат йўқолиши\n• Кўриш бирдан бузилиши\n• Юзнинг бир томони осилиши\n• Қўлда кучсизлик\n• Нутқ бузилиши\n• Вақт — дарҳол 103!\n\nБелгилар бошланган вақтни эслаб қолинг. Сақлаб қўйинг ва оилангизга юборинг.\n\nМашхура Сирожиддиновна — кардиолог, ЭхоКГ ва допплер мутахассиси, Тошкент.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "caption_ru": "Признаки инсульта — BE FAST: равновесие, зрение, лицо, рука, речь, время. При любом из признаков — немедленно 103.\n\nЗапись: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nИнформация носит ознакомительный характер. Диагноз и лечение назначает только врач.\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "hashtags": [
+        "#mashhurkardiolog",
+        "#инсульт",
+        "#BEFAST",
+        "#юраксаломатлиги",
+        "#профилактика",
+        "#Тошкент"
+      ]
+    },
+    "image": {
+      "image": {
+        "title": "Белги ўтиб кетди — бу ҳам сигнал",
+        "text": "Инсульт белгилари бир неча дақиқада йўқолса ҳам, дарҳол 103 га қўнғироқ қилинг ва вақтни ёзинг."
+      },
+      "caption_uz": "Эрталабки эслатма: инсульт белгилари баъзан бир неча дақиқада ўзи ўтиб кетади. Бу «ўтиб кетди, демак ҳаммаси жойида» дегани эмас.\n\nБундай вақтинчалик эпизод (транзитор ишемик атака) ҳам шошилинч текширувни талаб қилади (AHA/ASA). Юз, қўл, нутқ, мувозанат ёки кўриш бирдан бузилса — белги қайтган бўлса ҳам, дарҳол 103.\n\nСақлаб қўйинг ва оилангизга юборинг.\n\nМашхура Сирожиддиновна — кардиолог, ЭхоКГ ва допплер мутахассиси, Тошкент.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "caption_ru": "Симптомы инсульта, которые прошли сами за несколько минут, — тоже повод сразу звонить 103 (AHA/ASA).\n\nЗапись: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nИнформация носит ознакомительный характер. Диагноз и лечение назначает только врач.\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "hashtags": [
+        "#mashhurkardiolog",
+        "#инсульт",
+        "#BEFAST",
+        "#юраксаломатлиги",
+        "#103",
+        "#Тошкент"
+      ]
+    },
+    "stories": [
+      {
+        "title": "Сиз биласизми?",
+        "text": "BE FAST қоидасидаги ҳарфлар нимани англатади? Тахмин қилинг!",
+        "cta": "Жавоб беринг"
+      },
+      {
+        "title": "Вақтни ёзиб қўйинг",
+        "text": "Белгилар бошланган соатни эслаш шифокорларга жуда ёрдам беради",
+        "cta": "Сақлаб қўйинг"
+      },
+      {
+        "title": "Бугун 19:00 да",
+        "text": "Бугун 19:00 да — инсульт белгиларини 1 дақиқада эслаб қолиш",
+        "cta": "Эслатма қўйинг"
+      }
+    ],
+    "post": {
+      "type": "carousel",
+      "slides": [
+        {
+          "title": "103 келгунча: оила учун режа",
+          "text": "Инсульт белгиларини кўрдингизми? Сақлаб қўйинг"
+        },
+        {
+          "title": "1. Дарҳол 103",
+          "text": "Ўзингиз машинада олиб боришдан кўра тез ёрдам маъқул"
+        },
+        {
+          "title": "2. Вақтни ёзинг",
+          "text": "Белгилар қачон бошланганини ёки охирги марта соғлом кўрилганини"
+        },
+        {
+          "title": "3. Ёнида қолинг",
+          "text": "Хотиржам гапиринг, ёлғиз қолдирманг"
+        },
+        {
+          "title": "4. Қулай ҳолат",
+          "text": "Қусиш бўлса, ёнбошга ётқизинг, нафасини кузатинг"
+        },
+        {
+          "title": "5. Ҳеч нарса едирманг",
+          "text": "Ютиш бузилган бўлиши мумкин — сув ва овқат берманг"
+        },
+        {
+          "title": "6. Ҳужжатлар тайёр",
+          "text": "Паспорт ва ичаётган дорилар рўйхатини олиб чиқинг"
+        },
+        {
+          "title": "Белги ўтса ҳам — 103",
+          "text": "Вақтинчалик белги ҳам шошилинч текширув талаб қилади"
+        },
+        {
+          "title": "Олдиндан тайёрланинг",
+          "text": "Хавф омилларини қабулда бирга баҳолаймиз. Ёзилиш — изоҳда"
+        }
+      ],
+      "caption_uz": "103 келгунча нима қилиш керак — оила учун қисқа режа.\n\n• Дарҳол 103 — ўзингиз олиб боришдан кўра тез ёрдам маъқул\n• Белгилар бошланган вақтни ёзинг\n• Ёнида қолинг, қусиш бўлса ёнбошга ётқизинг\n• Сув ва овқат берманг — ютиш бузилган бўлиши мумкин\n• Ичаётган дорилар рўйхатини олиб чиқинг\n\nСақлаб қўйинг ва яқинларингизга юборинг.\n\nМашхура Сирожиддиновна — кардиолог, ЭхоКГ ва допплер мутахассиси, Тошкент.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "caption_ru": "Что делать, пока едет скорая при подозрении на инсульт: звоните 103, запишите время начала симптомов, не давайте есть и пить, возьмите список лекарств.\n\nЗапись: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nИнформация носит ознакомительный характер. Диагноз и лечение назначает только врач.\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "hashtags": [
+        "#mashhurkardiolog",
+        "#инсульт",
+        "#биринчиёрдам",
+        "#103",
+        "#юраксаломатлиги",
+        "#инсультпомощь",
+        "#Тошкент"
+      ]
+    }
+  },
+  "youtube": {
+    "shorts": {
+      "hook": "Инсультда ҳар бир дақиқа муҳим",
+      "slides": [
+        {
+          "title": "Инсультда вақт — муҳим",
+          "text": "Белгиларни эслаб қолиш осон"
+        },
+        {
+          "title": "«Ўтиб кетади» деб кутманг",
+          "text": "Даволаш эрта бошланса, натижа яхшироқ бўлиши мумкин"
+        },
+        {
+          "title": "F — Юз",
+          "text": "Жилмайганда юзнинг бир томони осиладими?"
+        },
+        {
+          "title": "A — Қўл",
+          "text": "Иккала қўлни кўтаринг: бири тушиб кетадими?"
+        },
+        {
+          "title": "S — Нутқ",
+          "text": "Гап тушунарсиз ёки ғализ бўлиб қолдими?"
+        },
+        {
+          "title": "B, E — Мувозанат ва кўриш",
+          "text": "Бирдан гандираклаш ёки кўриш бузилиши"
+        },
+        {
+          "title": "T — Вақт",
+          "text": "Дарҳол 103! Белгилар бошланган вақтни эслаб қолинг"
+        },
+        {
+          "title": "Профилактика режаси",
+          "text": "Хавф омилларини қабулда бирга баҳолаймиз"
+        }
+      ],
+      "script_uz": "Инсультда ҳар бир дақиқа муҳим. Белгиларни эслаб қолиш эса жуда осон. Кўпинча яқинлар белгини кўради, лекин «дам олсин, ўтиб кетади» деб кутишади. Инсультда мия қисми етарли қон ололмайди, даволаш қанча эрта бошланса, натижа шунча яхши бўлиши мумкин. Америка юрак ва инсульт ассоциацияси оддий FAST қоидасини тавсия қилади: юз, қўл, нутқ ва вақт. Кўпинча унга яна икки белги қўшилади — мувозанат ва кўриш. Бу BE FAST деб аталади. Масалан, дастурхон атрофида бувингиз бирдан пиёлани ушлай олмай қолди, гапи тушунарсиз бўлди. Ундан жилмайишни сўранг — юзнинг бир томони осилмаяптими? Иккала қўлини кўтаришни сўранг. Оддий гапни такрорлатинг. Бирортаси бузилса — кутманг, дарҳол 103 га қўнғироқ қилинг ва белгилар бошланган вақтни эслаб қолинг. Бу видеони оилангизга юборинг. Инсульт хавфини камайтириш режасини эса қабулда бирга тузамиз.",
+      "title": "Инсульт белгиларини қандай таниш мумкин? Юз, қўл, нутқ, вақт — BE FAST",
+      "description": "Инсультнинг илк белгиларини таниш яқинингизнинг ҳаётини сақлаб қолишга ёрдам бериши мумкин. Кардиолог Машхура Сирожиддиновна FAST ва BE FAST қоидаларини оддий тилда тушунтиради: юз, қўл, нутқ, мувозанат, кўриш ва вақт. Белгилардан бири пайдо бўлса — дарҳол 103.\n\nПризнаки инсульта: правило FAST / BE FAST — лицо, рука, речь, время. Звоните 103.\n\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\nЗапись: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.\n\nМанбалар:\n• American Stroke Association (AHA/ASA): Stroke Warning Signs and Symptoms — F.A.S.T. (2024)\n• AHA/ASA 2019 Guidelines for the Early Management of Patients With Acute Ischemic Stroke (Powers WJ et al., Stroke) (2019)\n• Easton JD et al. Definition and Evaluation of Transient Ischemic Attack. AHA/ASA Scientific Statement, Stroke (2009)\n• AHA/ASA 2019 Guidelines for the Early Management of Patients With Acute Ischemic Stroke (Powers WJ et al., Stroke) (2019)",
+      "tags": [
+        "инсульт белгилари",
+        "инсульт",
+        "BE FAST",
+        "FAST инсульт",
+        "мия инсульти",
+        "103 тез ёрдам",
+        "признаки инсульта",
+        "инсульт симптомы",
+        "первые признаки инсульта",
+        "кардиолог Тошкент",
+        "кардиолог Ташкент",
+        "инсульт профилактикаси"
+      ]
+    }
+  },
+  "tiktok": {
+    "hook": "Инсультда ҳар бир дақиқа муҳим",
+    "slides": [
+      {
+        "title": "Инсультда вақт — муҳим",
+        "text": "Белгиларни эслаб қолиш осон"
+      },
+      {
+        "title": "«Ўтиб кетади» деб кутманг",
+        "text": "Даволаш эрта бошланса, натижа яхшироқ бўлиши мумкин"
+      },
+      {
+        "title": "F — Юз",
+        "text": "Жилмайганда юзнинг бир томони осиладими?"
+      },
+      {
+        "title": "A — Қўл",
+        "text": "Иккала қўлни кўтаринг: бири тушиб кетадими?"
+      },
+      {
+        "title": "S — Нутқ",
+        "text": "Гап тушунарсиз ёки ғализ бўлиб қолдими?"
+      },
+      {
+        "title": "B, E — Мувозанат ва кўриш",
+        "text": "Бирдан гандираклаш ёки кўриш бузилиши"
+      },
+      {
+        "title": "T — Вақт",
+        "text": "Дарҳол 103! Белгилар бошланган вақтни эслаб қолинг"
+      },
+      {
+        "title": "Профилактика режаси",
+        "text": "Хавф омилларини қабулда бирга баҳолаймиз"
+      }
+    ],
+    "script_uz": "Инсультда ҳар бир дақиқа муҳим. Белгиларни эслаб қолиш эса жуда осон. Кўпинча яқинлар белгини кўради, лекин «дам олсин, ўтиб кетади» деб кутишади. Инсультда мия қисми етарли қон ололмайди, даволаш қанча эрта бошланса, натижа шунча яхши бўлиши мумкин. Америка юрак ва инсульт ассоциацияси оддий FAST қоидасини тавсия қилади: юз, қўл, нутқ ва вақт. Кўпинча унга яна икки белги қўшилади — мувозанат ва кўриш. Бу BE FAST деб аталади. Масалан, дастурхон атрофида бувингиз бирдан пиёлани ушлай олмай қолди, гапи тушунарсиз бўлди. Ундан жилмайишни сўранг — юзнинг бир томони осилмаяптими? Иккала қўлини кўтаришни сўранг. Оддий гапни такрорлатинг. Бирортаси бузилса — кутманг, дарҳол 103 га қўнғироқ қилинг ва белгилар бошланган вақтни эслаб қолинг. Бу видеони оилангизга юборинг. Инсульт хавфини камайтириш режасини эса қабулда бирга тузамиз.",
+    "caption": "Инсульт белгилари: юз, қўл, нутқ — вақт! Дарҳол 103 #инсульт #BEFAST #юрак #mashhurkardiolog"
+  },
+  "facebook": {
+    "video_description": "Бу видеони ота-онангиз, бувангиз ва бобонгиз билан бирга кўринг.\n\nИнсультда ҳар бир дақиқа муҳим. FAST қоидаси: Юз — жилмайганда бир томони осиладими? Қўл — иккала қўлни кўтара оладими? Нутқ — гапи тушунарсиз бўлдими? Вақт — дарҳол 103 га қўнғироқ қилинг. Кўпинча яна мувозанат ва кўриш бирдан бузилиши ҳам қўшилади (BE FAST).\n\nБелгилар бошланган вақтни эслаб қолинг ва тез ёрдамни кутинг. Улашинг — бу оддий қоида кимнингдир яқинига ёрдам бериши мумкин.\n\nМашхура Сирожиддиновна — кардиолог, ЭхоКГ ва допплер мутахассиси, Тошкент.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+    "post": {
+      "text": "Инсульт белгилари ўтиб кетса ҳам — бу сигнал.\n\nБаъзан юз осилиши, қўлда кучсизлик ёки нутқ бузилиши бир неча дақиқада ўзи йўқолади. Америка юрак ва инсульт ассоциацияси маълумотига кўра, бундай вақтинчалик эпизод ҳам шошилинч ёрдамни талаб қилади. Кутманг — дарҳол 103 ва белгилар бошланган вақтни ёзиб қўйинг.\n\nМашхура Сирожиддиновна — кардиолог, ЭхоКГ ва допплер мутахассиси, Тошкент.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.",
+      "image": {
+        "title": "Белги ўтиб кетди — бу ҳам сигнал",
+        "text": "Инсульт белгилари бир неча дақиқада йўқолса ҳам, дарҳол 103 га қўнғироқ қилинг ва вақтни ёзинг."
+      }
+    },
+    "album_text": "103 келгунча: инсультда оила учун амалий режа.\n\nДарҳол 103 га қўнғироқ қилинг — тез ёрдам йўлда ёрдам беришни бошлайди ва керакли шифохонага олиб боради. Белгилар бошланган вақтни ёзинг. Беморни ёлғиз қолдирманг, қусиш бўлса ёнбошга ётқизинг. Сув ва овқат берманг — ютиш бузилган бўлиши мумкин. Ичаётган дорилар рўйхатини олиб чиқинг.\n\nУлашинг — бу режани бутун оила билиши керак.\n\nМашхура Сирожиддиновна — кардиолог, ЭхоКГ ва допплер мутахассиси, Тошкент.\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\nМаълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди."
+  },
+  "telegram": {
+    "video_caption": "<b>Инсульт белгилари: BE FAST</b>\n\nЮз осилиши, қўлда кучсизлик, нутқ бузилиши, мувозанат ёки кўриш бирдан бузилиши — <b>дарҳол 103</b>. Белгилар бошланган вақтни эслаб қолинг.\n\n<i>Видеони оилангизга юборинг.</i>\n\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\n<i>Маълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.</i>\n\n<b>Манбалар:</b>\n• American Stroke Association (AHA/ASA): Stroke Warning Signs and Symptoms — F.A.S.T. (2024)\n• AHA/ASA 2019 Guidelines for the Early Management of Patients With Acute Ischemic Stroke (Powers WJ et al., Stroke) (2019)\n• Easton JD et al. Definition and Evaluation of Transient Ischemic Attack. AHA/ASA Scientific Statement, Stroke (2009)\n• AHA/ASA 2019 Guidelines for the Early Management of Patients With Acute Ischemic Stroke (Powers WJ et al., Stroke) (2019)",
+    "useful_post": {
+      "text": "<b>Белги ўтиб кетди — бу ҳам сигнал</b>\n\nИнсульт белгилари баъзан бир неча дақиқада йўқолади. Бу вақтинчалик эпизод (транзитор ишемик атака) ҳам <b>шошилинч текширувни</b> талаб қилади (AHA/ASA).\n\n• Юз, қўл, нутқ, мувозанат ёки кўриш бирдан бузилдими?\n• Белги қайтган бўлса ҳам — <b>дарҳол 103</b>\n• Бошланган вақтни ёзиб қўйинг\n\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\n<i>Маълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.</i>",
+      "image": {
+        "title": "Белги ўтиб кетди — бу ҳам сигнал",
+        "text": "Инсульт белгилари бир неча дақиқада йўқолса ҳам, дарҳол 103 га қўнғироқ қилинг ва вақтни ёзинг."
+      }
+    },
+    "carousel_text": "<b>103 келгунча: оила учун режа</b>\n\n1. <b>Дарҳол 103</b> — ўзингиз олиб боришдан кўра тез ёрдам маъқул\n2. <b>Вақтни ёзинг</b> — белгилар қачон бошланди\n3. <b>Ёнида қолинг</b>, хотиржам гапиринг\n4. Қусиш бўлса — <b>ёнбошга</b> ётқизинг\n5. <b>Сув ва овқат берманг</b> — ютиш бузилган бўлиши мумкин\n6. Паспорт ва <b>дорилар рўйхатини</b> олинг\n\n<i>Белги ўтиб кетса ҳам — 103 (AHA/ASA).</i>\n\nЁзилиш: +998 88 427 00 88 · +998 97 492 00 88 · +998 97 427 00 88\n\n<i>Маълумот танишув учун. Ташхис ва даволашни фақат шифокор белгилайди.</i>"
+  },
+  "date": "2026-12-22",
+  "source": "library",
+  "_review": {
+    "instagram.reels": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "instagram.post": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "instagram.stories": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "youtube.shorts": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "tiktok": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "facebook.post": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "facebook.video_description": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "telegram.useful_post": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "telegram.video_caption": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "facebook.album_text": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "telegram.carousel_text": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    },
+    "instagram.image": {
+      "issues": [],
+      "risk": 0,
+      "fix": null
+    }
+  },
+  "_held": [],
+  "_media": {
+    "instagram.reels": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/main_video.mp4",
+    "youtube.shorts": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/main_video.mp4",
+    "tiktok": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/main_video.mp4",
+    "facebook.video": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/main_video.mp4",
+    "telegram.video": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/main_video.mp4",
+    "instagram.post.0": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_01.jpg",
+    "instagram.post.1": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_02.jpg",
+    "instagram.post.2": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_03.jpg",
+    "instagram.post.3": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_04.jpg",
+    "instagram.post.4": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_05.jpg",
+    "instagram.post.5": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_06.jpg",
+    "instagram.post.6": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_07.jpg",
+    "instagram.post.7": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_08.jpg",
+    "instagram.post.8": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/ig_carousel/slide_09.jpg",
+    "instagram.image": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/morning_post.jpg",
+    "facebook.post": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/morning_post.jpg",
+    "telegram.useful_post": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/morning_post.jpg",
+    "instagram.story1": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/story1.jpg",
+    "facebook.story1": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/story1.jpg",
+    "instagram.story2": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/story2.jpg",
+    "facebook.story2": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/story2.jpg",
+    "instagram.story3": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/story3.jpg",
+    "facebook.story3": "/home/runner/work/mashhur-ai-agency/mashhur-ai-agency/out/2026-12-22/story3.jpg"
+  },
+  "_urls": {
+    "instagram.reels": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_reels.mp4",
+    "instagram.post.0": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_0.jpg",
+    "instagram.post.1": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_1.jpg",
+    "instagram.post.2": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_2.jpg",
+    "instagram.post.3": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_3.jpg",
+    "instagram.post.4": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_4.jpg",
+    "instagram.post.5": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_5.jpg",
+    "instagram.post.6": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_6.jpg",
+    "instagram.post.7": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_7.jpg",
+    "instagram.post.8": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_post_8.jpg",
+    "instagram.image": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_image.jpg",
+    "instagram.story1": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_story1.jpg",
+    "instagram.story2": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_story2.jpg",
+    "instagram.story3": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_story3.jpg",
+    "youtube.shorts": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_reels.mp4",
+    "tiktok": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_reels.mp4",
+    "facebook.video": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_reels.mp4",
+    "telegram.video": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_reels.mp4",
+    "facebook.post": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_image.jpg",
+    "telegram.useful_post": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_image.jpg",
+    "facebook.story1": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_story1.jpg",
+    "facebook.story2": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_story2.jpg",
+    "facebook.story3": "https://kardiolog08.github.io/mashhur-media/2026-12-22/instagram_story3.jpg"
+  },
+  "_slots": {
+    "instagram.image": "08:00",
+    "facebook.post": "08:00",
+    "telegram.useful_post": "08:00",
+    "instagram.story1": "08:00",
+    "facebook.story1": "08:00",
+    "instagram.post": "13:00",
+    "facebook.album": "13:00",
+    "telegram.carousel": "13:00",
+    "instagram.story2": "13:00",
+    "facebook.story2": "13:00",
+    "instagram.reels": "19:00",
+    "youtube.shorts": "19:00",
+    "tiktok": "19:00",
+    "facebook.video": "19:00",
+    "telegram.video": "19:00",
+    "instagram.story3": "19:00",
+    "facebook.story3": "19:00",
+    "telegram.story_handoff": "19:00"
+  },
+  "_voice": true
+}

@@ -1,0 +1,92 @@
+{
+  "instagram.image": {
+    "id": "18116247023624412",
+    "at": "2026-12-17T07:52:25.348893+05:00",
+    "platform": "instagram"
+  },
+  "facebook.post": {
+    "id": "1488469804347379_122108057319576120",
+    "at": "2026-12-17T07:52:29.548430+05:00",
+    "platform": "facebook"
+  },
+  "telegram.useful_post": {
+    "id": "65",
+    "at": "2026-12-17T07:52:30.578921+05:00",
+    "platform": "telegram"
+  },
+  "instagram.story1": {
+    "id": "18140287936758416",
+    "at": "2026-12-17T07:52:38.710824+05:00",
+    "platform": "instagram"
+  },
+  "facebook.story1": {
+    "id": "1475201684170427",
+    "at": "2026-12-17T07:52:43.788006+05:00",
+    "platform": "facebook"
+  },
+  "instagram.post": {
+    "id": "17907506307370914",
+    "at": "2026-12-17T13:02:56.469560+05:00",
+    "platform": "instagram"
+  },
+  "facebook.album": {
+    "id": "1488469804347379_122108262105576120",
+    "at": "2026-12-17T13:03:10.799649+05:00",
+    "platform": "facebook"
+  },
+  "telegram.carousel": {
+    "id": "ok",
+    "at": "2026-12-17T13:03:14.436218+05:00",
+    "platform": "telegram"
+  },
+  "instagram.story2": {
+    "id": "18117790949176031",
+    "at": "2026-12-17T13:03:22.862469+05:00",
+    "platform": "instagram"
+  },
+  "facebook.story2": {
+    "id": "2702769753576835",
+    "at": "2026-12-17T13:03:27.878835+05:00",
+    "platform": "facebook"
+  },
+  "instagram.reels": {
+    "id": "18455966293131287",
+    "at": "2026-12-17T19:03:18.694399+05:00",
+    "platform": "instagram"
+  },
+  "youtube.shorts": {
+    "id": "Da4pAC2Je-0",
+    "at": "2026-12-17T19:03:21.234842+05:00",
+    "platform": "youtube"
+  },
+  "tiktok": {
+    "id": "inbox:v_inbox_file~v2.7720273271991928854",
+    "at": "2026-12-17T19:03:24.525960+05:00",
+    "platform": "tiktok"
+  },
+  "facebook.video": {
+    "id": "1145924461776955",
+    "at": "2026-12-17T19:03:28.980699+05:00",
+    "platform": "facebook"
+  },
+  "telegram.video": {
+    "id": "74",
+    "at": "2026-12-17T19:03:31.504290+05:00",
+    "platform": "telegram"
+  },
+  "instagram.story3": {
+    "id": "18126629110980640",
+    "at": "2026-12-17T19:03:38.155481+05:00",
+    "platform": "instagram"
+  },
+  "facebook.story3": {
+    "id": "1150359531365674",
+    "at": "2026-12-17T19:03:42.196528+05:00",
+    "platform": "facebook"
+  },
+  "telegram.story_handoff": {
+    "id": "49",
+    "at": "2026-12-17T19:03:57.326425+05:00",
+    "platform": "telegram"
+  }
+}

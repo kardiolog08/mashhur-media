@@ -1,0 +1,124 @@
+# 24/7 AI маркетинг агентлиги — барча жадваллар (UTC; Тошкент = UTC+5)
+name: AI Marketing Agency
+# Оммавий репо: Actions бепул. Токенлар фақат GitHub Secrets'да. Аргументларга ҳеч қачон калит ёзилмайди (лог оммавий).
+# Хавфсизлик: фақат schedule ва workflow_dispatch (ёзиш ҳуқуқи борлар). pull_request триггери ЙЎҚ.
+
+on:
+  schedule:
+    - cron: "20 0 * * *"     # 05:20 TK — plan (кунлик контент)
+    - cron: "10 2 * * *"     # 08:00 слот (GitHub ~30–70 дақ кечикади)
+    - cron: "10 7 * * *"     # 13:00 слот
+    - cron: "10 13 * * *"    # 19:00 слот
+    - cron: "17 */2 * * *"   # ҳар 2 соатда — community (изоҳ/хабарлар; Actions бепул лимитини тежаш)
+    - cron: "40 0 * * *"     # 05:40 TK — munozara: Instagram trend qidiruvi; seshanba/juma — post tayyorlash
+    - cron: "30 18 * * *"    # 23:30 TK — analytics
+    - cron: "0 4 * * 1"      # душанба 09:00 TK — ҳафталик ҳисобот + стратегия
+    - cron: "10 4 1 * *"     # ойнинг 1-куни — ойлик ҳисобот
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "plan | publish | community | analytics | report | check"
+        required: true
+        default: check
+      args:
+        description: "масалан: --slot 19:30   ёки   --days 30"
+        required: false
+        default: ""
+      dry_run:
+        description: "1 = синов (ҳеч нарса жойланмайди)"
+        required: false
+        default: "0"
+
+concurrency:
+  group: agency-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  models: read
+
+env:
+  DRY_RUN: ${{ github.event.inputs.dry_run || vars.DRY_RUN || '0' }}
+  META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v23.0' }}
+  YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+  TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY || 'SELF_ONLY' }}
+  # Оммавий (махфий эмас) идентификаторлар
+  MEDIA_REPO: ${{ github.repository }}
+  MEDIA_REPO_TOKEN: ${{ github.token }}
+  MODELS_TOKEN: ${{ github.token }}
+  IG_USERNAME: mashhurkardiolog.ai
+  FB_PAGE_ID: "1488469804347379"
+  IG_USER_ID: "17841420314523364"
+  TELEGRAM_CHANNEL_ID: "@mashhurkardiolog_ai"
+  TELEGRAM_OWNER_USERNAME: JMS_cardiologist
+  # Махфий калитлар — фақат GitHub Secrets'да (логда яширинади)
+  META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+  META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_OWNER_CHAT_ID: ${{ secrets.TELEGRAM_OWNER_CHAT_ID }}
+  YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+  YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+  YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+  TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+  TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+  TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+  GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Калитлар қўшилганми
+        id: ready
+        run: |
+          if [ -z "$META_USER_TOKEN$META_PAGE_TOKEN$TELEGRAM_BOT_TOKEN" ]; then
+            echo "::notice::Secrets ҳали қўшилмаган — иш ўтказиб юборилди"; echo "go=0" >> $GITHUB_OUTPUT
+          else echo "go=1" >> $GITHUB_OUTPUT; fi
+
+      - name: Буйруқни аниқлаш
+        if: steps.ready.outputs.go == '1'
+        id: cmd
+        run: |
+          S="${{ github.event.schedule }}"
+          case "$S" in
+            "20 0 * * *")  echo "c=plan"                  >> $GITHUB_OUTPUT ;;
+            "10 2 * * *")  echo "c=publish --slot 08:00"  >> $GITHUB_OUTPUT ;;
+            "10 7 * * *")  echo "c=publish --slot 13:00"  >> $GITHUB_OUTPUT ;;
+            "10 13 * * *") echo "c=publish --slot 19:00"  >> $GITHUB_OUTPUT ;;
+            "17 */2 * * *") echo "c=community"             >> $GITHUB_OUTPUT ;;
+            "40 0 * * *")  echo "c=debate"                >> $GITHUB_OUTPUT ;;
+            "30 18 * * *") echo "c=analytics"             >> $GITHUB_OUTPUT ;;
+            "0 4 * * 1")   echo "c=report --days 7"       >> $GITHUB_OUTPUT ;;
+            "10 4 1 * *")  echo "c=report --days 30"      >> $GITHUB_OUTPUT ;;
+            *)             echo "c=${{ github.event.inputs.command }} ${{ github.event.inputs.args }}" >> $GITHUB_OUTPUT ;;
+          esac
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Боғлиқликлар
+        if: steps.ready.outputs.go == '1'
+        run: |
+          case "${{ steps.cmd.outputs.c }}" in
+            plan*|publish*|debate*) sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null ;;
+          esac
+          pip install -q -r requirements.txt
+
+      - name: Ишга тушириш — ${{ steps.cmd.outputs.c }}
+        if: steps.ready.outputs.go == '1'
+        run: python -m agency ${{ steps.cmd.outputs.c }}
+
+      - name: Ҳолатни сақлаш (data/)
+        if: steps.ready.outputs.go == '1' && (always() && env.DRY_RUN != '1')
+        run: |
+          git config user.name "ai-agency-bot"
+          git config user.email "ai-agency-bot@users.noreply.github.com"
+          git add data/ || true
+          git diff --cached --quiet || (git commit -m "state: ${{ steps.cmd.outputs.c }} $(date -u +%F' '%H:%M)" && git pull --rebase -q && git push -q)
