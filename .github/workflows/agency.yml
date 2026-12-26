@@ -99,6 +99,7 @@ jobs:
           esac
 
       - uses: actions/setup-python@v5
+        if: steps.ready.outputs.go == '1'
         with:
           python-version: "3.12"
           cache: pip
