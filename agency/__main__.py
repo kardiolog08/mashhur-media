@@ -44,6 +44,7 @@ def main(argv=None):
     sub.add_parser("community")
     a = sub.add_parser("debate"); a.add_argument("--force", action="store_true")
     sub.add_parser("community-test")
+    a = sub.add_parser("repost"); a.add_argument("--name")
     sub.add_parser("analytics")
     a = sub.add_parser("report"); a.add_argument("--days", type=int, default=7)
     sub.add_parser("check")
@@ -93,6 +94,11 @@ def main(argv=None):
         res = run(args.name, [x for x in args.redo.split(",") if x] or None)
         if any(k.endswith("_error") for k in res):
             log.error("Баъзи тармоқларга жойланмади: %s", res)
+    elif args.cmd == "repost":
+        from .repost import run as repost_run
+        res = repost_run(args.name)
+        if any(k.endswith("_error") for k in res):
+            log.error("Repost: baʼzi tarmoqlarga chiqmadi: %s", res)
     elif args.cmd == "community-test":
         from .community import selftest
         selftest()

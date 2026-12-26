@@ -9,6 +9,7 @@ on:
     - cron: "10 2 * * *"     # 08:00 слот (GitHub ~30–70 дақ кечикади)
     - cron: "10 7 * * *"     # 13:00 слот
     - cron: "10 13 * * *"    # 19:00 слот
+    - cron: "10 11 * * *"    # 16:00 TK — eng ko'p ko'rilgan videolardan qayta montaj (kuniga 1 ta)
     - cron: "17 */2 * * *"   # ҳар 2 соатда — community (изоҳ/хабарлар; Actions бепул лимитини тежаш)
     - cron: "40 0 * * *"     # 05:40 TK — munozara: Instagram trend qidiruvi; seshanba/juma — post tayyorlash
     - cron: "30 18 * * *"    # 23:30 TK — analytics
@@ -90,6 +91,7 @@ jobs:
             "10 2 * * *")  echo "c=publish --slot 08:00"  >> $GITHUB_OUTPUT ;;
             "10 7 * * *")  echo "c=publish --slot 13:00"  >> $GITHUB_OUTPUT ;;
             "10 13 * * *") echo "c=publish --slot 19:00"  >> $GITHUB_OUTPUT ;;
+            "10 11 * * *") echo "c=repost"                >> $GITHUB_OUTPUT ;;
             "17 */2 * * *") echo "c=community"             >> $GITHUB_OUTPUT ;;
             "40 0 * * *")  echo "c=debate"                >> $GITHUB_OUTPUT ;;
             "30 18 * * *") echo "c=analytics"             >> $GITHUB_OUTPUT ;;
@@ -108,7 +110,7 @@ jobs:
         if: steps.ready.outputs.go == '1'
         run: |
           case "${{ steps.cmd.outputs.c }}" in
-            plan*|publish*|debate*) sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null ;;
+            plan*|publish*|debate*|repost*) sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null ;;
           esac
           pip install -q -r requirements.txt
 
