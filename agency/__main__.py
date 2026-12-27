@@ -36,6 +36,18 @@ def check():
     return 0 if ok_all else 1
 
 
+def _resolve_meta():
+    """Фақат META_USER_TOKEN берилган бўлса, саҳифа токенини олдиндан оламиз: режалаштирувчи ва
+    community/analytics META_PAGE_TOKEN борлигига қараб ишлайди, акс ҳолда Instagram/Facebook жим ўтказиб юборилади."""
+    if env("META_PAGE_TOKEN") or not env("META_USER_TOKEN"):
+        return
+    from .platforms import meta
+    try:
+        meta._tok()
+    except Exception as e:  # noqa: BLE001 — бошқа тармоқлар ишлайверсин
+        log.error("Meta токени ишламади, Instagram/Facebook ўтказиб юборилади: %s", type(e).__name__)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="agency")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -56,6 +68,7 @@ def main(argv=None):
     a = sub.add_parser("youtube-public"); a.add_argument("--ids", required=True)
     a = sub.add_parser("telegram-setup"); a.add_argument("--channel", required=True)
     args = p.parse_args(argv)
+    _resolve_meta()
 
     if args.cmd == "check":
         return check()
