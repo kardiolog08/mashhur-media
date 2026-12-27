@@ -286,3 +286,7 @@
 {"date": "2026-12-24", "item": "instagram.story3", "id": "18352800421255092", "topic": "checkup", "slot": "19:00", "at": "2026-12-24T19:05:36.140915+05:00"}
 {"date": "2026-12-24", "item": "facebook.story3", "id": "1545275177747233", "topic": "checkup", "slot": "19:00", "at": "2026-12-24T19:05:40.607080+05:00"}
 {"date": "2026-12-24", "item": "telegram.story_handoff", "id": "73", "topic": "checkup", "slot": "19:00", "at": "2026-12-24T19:06:00.139219+05:00"}
+{"date": "2026-12-27", "item": "instagram.image", "id": "17992800432065702", "topic": "heart_disease", "slot": "08:00", "at": "2026-12-27T09:01:58.417177+05:00"}
+{"date": "2026-12-27", "item": "facebook.post", "id": "1488469804347379_122112406089576120", "topic": "heart_disease", "slot": "08:00", "at": "2026-12-27T09:02:02.339314+05:00"}
+{"date": "2026-12-27", "item": "instagram.story1", "id": "18510832528102929", "topic": "heart_disease", "slot": "08:00", "at": "2026-12-27T09:02:19.383960+05:00"}
+{"date": "2026-12-27", "item": "facebook.story1", "id": "2322940714919291", "topic": "heart_disease", "slot": "08:00", "at": "2026-12-27T09:02:24.015485+05:00"}
