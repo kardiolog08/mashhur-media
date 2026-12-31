@@ -3,5 +3,6 @@
  "facebook": "1755174049660055",
  "youtube": "jlqJFYVEq7A",
  "tiktok": "inbox:v_inbox_file~v2.7725061896839497730",
- "telegram_error": "TELEGRAM_BOT_TOKEN йўқ"
+ "telegram_error": "TELEGRAM_BOT_TOKEN йўқ",
+ "skip_until_next": true
 }
